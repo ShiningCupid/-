@@ -25,7 +25,7 @@ export const botConfig = {
     activities: [
       {
         // Text users will see (example: "Playing /help | Titan Bot").
-        name: ",Moonlight roses and Cupids aim",
+        name: "Moonlight roses and cupids aim",
         // Activity type number (0 = Playing).
         type: 0, 
       },
